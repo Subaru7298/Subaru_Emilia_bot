@@ -1,0 +1,5 @@
+Subaru_Emilia_bot/
+├── bot.py
+├── requirements.txt
+├── anime_bot_data.pickle
+└── music/
